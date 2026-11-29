@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle that dims you to sleep</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lullock.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="sky" width="1280" height="800"></canvas>
+  <div id="veil"></div>
+  <header id="masthead">
+    <h1>Lullock</h1>
+    <p id="tagline">turn the rings until the stars settle, then breathe</p>
+  </header>
+  <p id="hint">drag a ring, or pick one with keys 1–5 and turn it with ← →</p>
+  <p id="progress">0 of 5 rings settled</p>
+  <div id="breath" hidden>
+    <div id="breath-circle"></div>
+    <p id="breath-word">breathe in</p>
+    <p id="breath-count"></p>
+  </div>
+  <div id="goodnight" hidden>
+    <p id="goodnight-line">Good night — the sky is settled.</p>
+    <button id="again" type="button">begin again</button>
+  </div>
+</div>
+<script src="motes.js"></script>
+<script src="render.js"></script>
+<script src="sound.js"></script>
+<script src="breath.js"></script>
+<script src="session.js"></script>
+</body>
+</html>
